@@ -1,15 +1,19 @@
 [theme]
-# Primary accent color for interactive elements.
-primaryColor = "#ff4b4b"
+base = "dark"
+primaryColor = "#10b981"
+backgroundColor = "#090d16"
+secondaryBackgroundColor = "#111827"
+textColor = "#f3f4f6"
+borderColor = "#1f2937"
+dataframeHeaderBackgroundColor = "#162032"
+showWidgetBorder = true
+showSidebarBorder = true
+chartCategoricalColors = ["#10b981", "#38bdf8", "#a78bfa", "#f59e0b", "#f43f5e", "#9ca3af"]
 
-# Background color for the main content area.
-backgroundColor = "#0E1117"
-
-# Background color used for the sidebar and most interactive widgets.
-secondaryBackgroundColor = "#31333F"
-
-# Color used for almost all text.
-textColor = "#ffffff"
+[theme.sidebar]
+backgroundColor = "#0d1320"
+secondaryBackgroundColor = "#162032"
+borderColor = "#1f2937"
 
 [browser]
 gatherUsageStats = false
