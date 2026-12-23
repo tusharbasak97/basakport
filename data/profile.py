@@ -317,9 +317,9 @@ PROJECTS = [
         "stack": ["HTML5 Canvas", "Web Crypto", "Web Audio API", "OKLCH CSS"],
         "summary": "Dual-canvas interactive fireworks & evergreen countdown using CSPRNG randomness and procedural audio synthesis.",
         "security": "Zero inline scripts; prefers-reduced-motion compliant animation loop.",
-        "live_url": None,
+        "live_url": "https://new-year-delta-eight.vercel.app/",
         "repo_url": "https://github.com/tusharbasak97/NewYear",
-        "status": "GitHub Pages Ready",
+        "status": "Production",
     },
     {
         "title": "CyberSec Interactive Portfolio",
